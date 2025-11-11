@@ -1,4 +1,3 @@
-time
 requests
 streamlit
 PyPDF2
